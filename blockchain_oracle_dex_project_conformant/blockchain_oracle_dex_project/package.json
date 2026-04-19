@@ -1,0 +1,22 @@
+{
+  "name": "oracle-dex-blockchain-project",
+  "version": "2.0.0",
+  "description": "Academic blockchain project: Oracle-powered multi-pair exchange with local demo mode and strict-conformance Chainlink mode",
+  "private": true,
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "node": "npx hardhat node",
+    "deploy:local": "node scripts/deploy-local.js",
+    "deploy:chainlink-fork": "node scripts/deploy-chainlink-fork.js",
+    "demo:swap": "node scripts/demo-swap.js",
+    "demo:swap:chainlink-fork": "node scripts/demo-swap-chainlink-fork.js",
+    "update:prices": "node scripts/update-prices.js",
+    "sync:fallbacks": "node scripts/sync-fallbacks-from-primary.js",
+    "test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.2",
+    "hardhat": "^2.22.10"
+  }
+}

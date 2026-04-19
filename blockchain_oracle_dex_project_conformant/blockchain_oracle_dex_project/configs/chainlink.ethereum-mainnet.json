@@ -1,0 +1,37 @@
+{
+  "description": "Chainlink Ethereum mainnet USD reference price feeds used in strict-conformance mode via a Hardhat mainnet fork.",
+  "network": "ethereum-mainnet",
+  "chainId": 1,
+  "assets": {
+    "ETH": {
+      "tokenAddress": "0x0000000000000000000000000000000000000000",
+      "tokenDecimals": 18,
+      "primaryFeed": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+      "heartbeatSeconds": 3600
+    },
+    "USDC": {
+      "tokenAddress": "DEPLOYED_AT_RUNTIME",
+      "tokenDecimals": 6,
+      "primaryFeed": "0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6",
+      "heartbeatSeconds": 86400
+    },
+    "USDT": {
+      "tokenAddress": "DEPLOYED_AT_RUNTIME",
+      "tokenDecimals": 6,
+      "primaryFeed": "0x3E7d1eAB13ad0104d2750B8863b489D65364e32D",
+      "heartbeatSeconds": 86400
+    },
+    "DAI": {
+      "tokenAddress": "DEPLOYED_AT_RUNTIME",
+      "tokenDecimals": 18,
+      "primaryFeed": "0xAed0c38402a5d19df6E4c03F4E2DceD6e29c1ee9",
+      "heartbeatSeconds": 86400
+    },
+    "WBTC": {
+      "tokenAddress": "DEPLOYED_AT_RUNTIME",
+      "tokenDecimals": 8,
+      "primaryFeed": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+      "heartbeatSeconds": 3600
+    }
+  }
+}

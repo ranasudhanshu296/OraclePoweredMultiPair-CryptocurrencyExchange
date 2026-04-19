@@ -1,0 +1,96 @@
+{
+  "mode": "strict-conformance-chainlink-mainnet-fork",
+  "description": "Local demo deployment that reads real-world prices from external Chainlink Ethereum mainnet feeds over a Hardhat fork and uses local fallback feeds for redundancy.",
+  "chainId": "31337",
+  "rpcUrl": "http://127.0.0.1:8545",
+  "oracleMode": "external-chainlink-primary-with-local-fallback",
+  "sourceNetwork": "ethereum-mainnet",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "nativeSymbol": "ETH",
+  "oracle": "0xEaE2f21073290ec7Cba7C6140352A805dd9678ce",
+  "dex": "0xBBAe4344F71C0fFBBdA6d2f4Dee813ebb982EB2b",
+  "tokens": {
+    "ETH": "0x0000000000000000000000000000000000000000",
+    "USDC": "0xAEb4c1F32F671F8cb671164f8e50867e3DAd180b",
+    "USDT": "0xe11e74EBc20CA5FE866e3eB9304a6142148953f7",
+    "DAI": "0xf8CC54cFF031fF0C9aC71728c6f39b9aDE7cb120",
+    "WBTC": "0x0A0962164D43C564d9d53a63a836D6B027B183ac"
+  },
+  "feedConfig": {
+    "ETH": {
+      "tokenAddress": "0x0000000000000000000000000000000000000000",
+      "primaryFeed": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+      "fallbackFeed": "0xC373Bd9a46df0946Dd2b8f52bFC8f4f5BC95c6dA",
+      "heartbeatSeconds": 3600,
+      "primarySourceKind": "external-chainlink",
+      "fallbackSourceKind": "local-mock",
+      "primarySnapshot": {
+        "feed": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+        "answer": "236096889000",
+        "decimals": 8,
+        "updatedAt": 1776314531
+      }
+    },
+    "USDC": {
+      "tokenAddress": "0xAEb4c1F32F671F8cb671164f8e50867e3DAd180b",
+      "primaryFeed": "0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6",
+      "fallbackFeed": "0xf07eC5fa63F57Ef97D5155FeC1D09cDF14a78BaC",
+      "heartbeatSeconds": 86400,
+      "primarySourceKind": "external-chainlink",
+      "fallbackSourceKind": "local-mock",
+      "primarySnapshot": {
+        "feed": "0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6",
+        "answer": "99977000",
+        "decimals": 8,
+        "updatedAt": 1776240011
+      }
+    },
+    "USDT": {
+      "tokenAddress": "0xe11e74EBc20CA5FE866e3eB9304a6142148953f7",
+      "primaryFeed": "0x3E7d1eAB13ad0104d2750B8863b489D65364e32D",
+      "fallbackFeed": "0xEa439e0C9EA630685b78628846535672E7dD94B2",
+      "heartbeatSeconds": 86400,
+      "primarySourceKind": "external-chainlink",
+      "fallbackSourceKind": "local-mock",
+      "primarySnapshot": {
+        "feed": "0x3E7d1eAB13ad0104d2750B8863b489D65364e32D",
+        "answer": "100020965",
+        "decimals": 8,
+        "updatedAt": 1776279215
+      }
+    },
+    "DAI": {
+      "tokenAddress": "0xf8CC54cFF031fF0C9aC71728c6f39b9aDE7cb120",
+      "primaryFeed": "0xAed0c38402a5d19df6E4c03F4E2DceD6e29c1ee9",
+      "fallbackFeed": "0x03393fE5c7870C248B63FC01abe7C1639673e7d3",
+      "heartbeatSeconds": 86400,
+      "primarySourceKind": "external-chainlink",
+      "fallbackSourceKind": "local-mock",
+      "primarySnapshot": {
+        "feed": "0xAed0c38402a5d19df6E4c03F4E2DceD6e29c1ee9",
+        "answer": "99989237",
+        "decimals": 8,
+        "updatedAt": 1776317327
+      }
+    },
+    "WBTC": {
+      "tokenAddress": "0x0A0962164D43C564d9d53a63a836D6B027B183ac",
+      "primaryFeed": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+      "fallbackFeed": "0x1aa43c68E7E9Cf1669EcCF5f8F704F766128d466",
+      "heartbeatSeconds": 3600,
+      "primarySourceKind": "external-chainlink",
+      "fallbackSourceKind": "local-mock",
+      "primarySnapshot": {
+        "feed": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+        "answer": "7512353953265",
+        "decimals": 8,
+        "updatedAt": 1776317627
+      }
+    }
+  },
+  "demoNotes": {
+    "feeBps": 30,
+    "liveDataOrigin": "Chainlink Ethereum mainnet price feeds",
+    "refreshHint": "Restart the forked Hardhat node to refresh to the newest Chainlink onchain prices."
+  }
+}
